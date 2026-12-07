@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: viralcut-ai-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: free
+    envVars:
+      - key: WHISPER_MODEL
+        value: tiny
+      - key: VIRALCUT_API_TOKEN
+        sync: false
